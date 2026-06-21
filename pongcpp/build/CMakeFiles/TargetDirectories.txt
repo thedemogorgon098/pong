@@ -1,0 +1,7 @@
+C:/Users/anujk/Downloads/pongcpp/pongcpp/build/CMakeFiles/ghostpong.dir
+C:/Users/anujk/Downloads/pongcpp/pongcpp/build/CMakeFiles/edit_cache.dir
+C:/Users/anujk/Downloads/pongcpp/pongcpp/build/CMakeFiles/rebuild_cache.dir
+C:/Users/anujk/Downloads/pongcpp/pongcpp/build/CMakeFiles/list_install_components.dir
+C:/Users/anujk/Downloads/pongcpp/pongcpp/build/CMakeFiles/install.dir
+C:/Users/anujk/Downloads/pongcpp/pongcpp/build/CMakeFiles/install/local.dir
+C:/Users/anujk/Downloads/pongcpp/pongcpp/build/CMakeFiles/install/strip.dir
